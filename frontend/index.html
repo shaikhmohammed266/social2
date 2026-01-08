@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Social Media Analytics Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Social Media Analytics</h1>
+    <select id="platformSelect">
+      <option value="all">All Platforms</option>
+      <option value="instagram">Instagram</option>
+      <option value="facebook">Facebook</option>
+      <option value="youtube">YouTube</option>
+    </select>
+  </header>
+
+  <!-- OVERVIEW CARDS -->
+  <section class="overview">
+    <div class="card">
+      <h3>Total Likes</h3>
+      <p id="totalLikes">0</p>
+    </div>
+    <div class="card">
+      <h3>Total Comments</h3>
+      <p id="totalComments">0</p>
+    </div>
+    <div class="card">
+      <h3>Total Shares</h3>
+      <p id="totalShares">0</p>
+    </div>
+    <div class="card">
+      <h3>Engagement Rate</h3>
+      <p id="engagementRate">0%</p>
+    </div>
+  </section>
+
+  <!-- CHARTS -->
+  <section class="charts">
+    <canvas id="engagementChart"></canvas>
+  </section>
+
+  <!-- CONTENT TABLE -->
+  <section class="table-section">
+    <h2>Recent Posts</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Type</th>
+          <th>Likes</th>
+          <th>Comments</th>
+          <th>Shares</th>
+        </tr>
+      </thead>
+      <tbody id="postsTable"></tbody>
+    </table>
+  </section>
+
+  <!-- AI QUERY -->
+  <section class="ai-section">
+    <h2>Ask AI</h2>
+    <input type="text" id="aiQuery" placeholder="Ask about engagement..." />
+    <button onclick="askAI()">Ask</button>
+    <p id="aiResponse"></p>
+
+
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

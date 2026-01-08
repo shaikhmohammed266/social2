@@ -1,0 +1,14 @@
+
+sudo apt install python3-venv python3-full
+python3 -m venv venv
+source venv/bin/activate
+
+
+pip install fastapi uvicorn
+uvicorn server:app --reload
+
+
+
+python3 -m pip install --user fastapi uvicorn
+pip install dotenv
+pip install motor
